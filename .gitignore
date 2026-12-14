@@ -1,0 +1,6 @@
+*.zip
+store/extra-solved.png
+.impeccable/
+__pycache__/
+.venv/
+.DS_Store

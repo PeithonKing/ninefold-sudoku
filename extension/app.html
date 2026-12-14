@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ninefold Sudoku</title>
+<link rel="icon" href="icons/32.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <button class="brand" data-go="home"><img src="icons/48.png" alt="">Ninefold</button>
+  <nav>
+    <button data-go="home">Home</button>
+    <button data-go="levels">Levels</button>
+    <button data-go="stats">Stats</button>
+    <button data-go="settings">Settings</button>
+  </nav>
+  <span id="flame" title="Daily streak"></span>
+</header>
+<main id="view"></main>
+<div id="toast" role="status"></div>
+<dialog id="dialog"></dialog>
+<canvas id="confetti"></canvas>
+<script src="levels.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
